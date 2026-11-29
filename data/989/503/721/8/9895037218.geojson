@@ -9,6 +9,19 @@
     "geom:bbox":"25.35195,56.0782,25.35195,56.0782",
     "geom:latitude":56.0782,
     "geom:longitude":25.35195,
+    "gn:admin1_code":"60",
+    "gn:admin2_code":"73",
+    "gn:asciiname":"Kalpokiskis",
+    "gn:country_code":"LT",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907523,
+    "gn:latitude":56.0782,
+    "gn:longitude":25.35195,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Kalpoki\u0161kis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073721 (Roki\u0161kis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907523: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907523"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037218,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Kalpoki\u0161kis",
     "wof:parent_id":102073721,
     "wof:placetype":"locality",

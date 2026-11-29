@@ -9,6 +9,19 @@
     "geom:bbox":"23.06979,54.84681,23.06979,54.84681",
     "geom:latitude":54.84681,
     "geom:longitude":23.06979,
+    "gn:admin1_code":"59",
+    "gn:admin2_code":"84",
+    "gn:asciiname":"Surpauliai",
+    "gn:country_code":"LT",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907405,
+    "gn:latitude":54.84681,
+    "gn:longitude":23.06979,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"\u0160urpauliai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073619 (\u0160akiai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907405: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907405"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037105,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"\u0160urpauliai",
     "wof:parent_id":102073619,
     "wof:placetype":"locality",

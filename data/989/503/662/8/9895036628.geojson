@@ -9,6 +9,19 @@
     "geom:bbox":"24.82865,54.71432,24.82865,54.71432",
     "geom:latitude":54.71432,
     "geom:longitude":24.82865,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"42",
+    "gn:asciiname":"Minina",
+    "gn:country_code":"LT",
+    "gn:dem":177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906918,
+    "gn:latitude":54.71432,
+    "gn:longitude":24.82865,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Minina",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073613 (Elektrenai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906918: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906918"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036628,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Minina",
     "wof:parent_id":102073613,
     "wof:placetype":"locality",

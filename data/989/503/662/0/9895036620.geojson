@@ -9,6 +9,19 @@
     "geom:bbox":"25.45711,54.44978,25.45711,54.44978",
     "geom:latitude":54.44978,
     "geom:longitude":25.45711,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"85",
+    "gn:asciiname":"Vinksnyne",
+    "gn:country_code":"LT",
+    "gn:dem":199,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906910,
+    "gn:latitude":54.44978,
+    "gn:longitude":25.45711,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Vink\u0161nyn\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073597 (\u0160alcininkai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906910: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906910"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036620,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Vink\u0161nyn\u0117",
     "wof:parent_id":102073597,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.52479,55.70988,22.52479,55.70988",
     "geom:latitude":55.70988,
     "geom:longitude":22.52479,
+    "gn:admin1_code":"63",
+    "gn:admin2_code":"78",
+    "gn:asciiname":"Keiniske",
+    "gn:country_code":"LT",
+    "gn:dem":189,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906786,
+    "gn:latitude":55.70988,
+    "gn:longitude":22.52479,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Keini\u0161k\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073699 (Tel\u0161iai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906786: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906786"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036497,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Keini\u0161k\u0117",
     "wof:parent_id":102073699,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.94597,55.91433,24.94597,55.91433",
     "geom:latitude":55.91433,
     "geom:longitude":24.94597,
+    "gn:admin1_code":"60",
+    "gn:admin2_code":"57",
+    "gn:asciiname":"Rudikeliai",
+    "gn:country_code":"LT",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907135,
+    "gn:latitude":55.91433,
+    "gn:longitude":24.94597,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Rudik\u0117liai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073705 (Kupi\u0161kis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907135: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907135"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036840,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Rudik\u0117liai",
     "wof:parent_id":102073705,
     "wof:placetype":"locality",

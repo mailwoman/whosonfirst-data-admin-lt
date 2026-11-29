@@ -9,6 +9,19 @@
     "geom:bbox":"23.25268,54.78391,23.25268,54.78391",
     "geom:latitude":54.78391,
     "geom:longitude":23.25268,
+    "gn:admin1_code":"59",
+    "gn:admin2_code":"84",
+    "gn:asciiname":"Masiauskai",
+    "gn:country_code":"LT",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907379,
+    "gn:latitude":54.78391,
+    "gn:longitude":23.25268,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Masiauskai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073619 (\u0160akiai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907379: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907379"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037079,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Masiauskai",
     "wof:parent_id":102073619,
     "wof:placetype":"locality",

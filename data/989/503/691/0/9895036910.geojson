@@ -9,6 +9,19 @@
     "geom:bbox":"23.11046,54.92509,23.11046,54.92509",
     "geom:latitude":54.92509,
     "geom:longitude":23.11046,
+    "gn:admin1_code":"59",
+    "gn:admin2_code":"84",
+    "gn:asciiname":"Lauciskiai",
+    "gn:country_code":"LT",
+    "gn:dem":81,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907206,
+    "gn:latitude":54.92509,
+    "gn:longitude":23.11046,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Lau\u010di\u0161kiai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073619 (\u0160akiai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907206: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907206"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036910,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Lau\u010di\u0161kiai",
     "wof:parent_id":102073619,
     "wof:placetype":"locality",

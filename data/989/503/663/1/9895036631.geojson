@@ -9,6 +9,19 @@
     "geom:bbox":"24.93237,55.01345,24.93237,55.01345",
     "geom:latitude":55.01345,
     "geom:longitude":24.93237,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"89",
+    "gn:asciiname":"Dailidzionys",
+    "gn:country_code":"LT",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906922,
+    "gn:latitude":55.01345,
+    "gn:longitude":24.93237,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Dailid\u017eionys",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073633 (\u0160irvintos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906922: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906922"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036631,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Dailid\u017eionys",
     "wof:parent_id":102073633,
     "wof:placetype":"locality",

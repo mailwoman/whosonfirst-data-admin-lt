@@ -9,6 +9,19 @@
     "geom:bbox":"22.80163,55.64013,22.80163,55.64013",
     "geom:latitude":55.64013,
     "geom:longitude":22.80163,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"54",
+    "gn:asciiname":"Didmedziai",
+    "gn:country_code":"LT",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906789,
+    "gn:latitude":55.64013,
+    "gn:longitude":22.80163,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Didmed\u017eiai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073673 (Kelme), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906789: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906789"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036500,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Didmed\u017eiai",
     "wof:parent_id":102073673,
     "wof:placetype":"locality",

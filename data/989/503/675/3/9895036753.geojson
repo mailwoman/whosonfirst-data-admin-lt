@@ -9,6 +9,19 @@
     "geom:bbox":"26.08866,55.00671,26.08866,55.00671",
     "geom:latitude":55.00671,
     "geom:longitude":26.08866,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"86",
+    "gn:asciiname":"Kienavas",
+    "gn:country_code":"LT",
+    "gn:dem":159,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907046,
+    "gn:latitude":55.00671,
+    "gn:longitude":26.08866,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Kienavas",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073665 (\u0160vencionys), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907046: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907046"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036753,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Kienavas",
     "wof:parent_id":102073665,
     "wof:placetype":"locality",

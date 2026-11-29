@@ -9,6 +9,19 @@
     "geom:bbox":"22.92,56.32109,22.92,56.32109",
     "geom:latitude":56.32109,
     "geom:longitude":22.92,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"32",
+    "gn:asciiname":"Alsai",
+    "gn:country_code":"LT",
+    "gn:dem":81,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118257,
+    "gn:latitude":56.32109,
+    "gn:longitude":22.92,
+    "gn:modification_date":"2024-10-25",
+    "gn:name":"Alsai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073715 (Akmene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118257: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118257"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037330,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Alsai",
     "wof:parent_id":102073715,
     "wof:placetype":"locality",

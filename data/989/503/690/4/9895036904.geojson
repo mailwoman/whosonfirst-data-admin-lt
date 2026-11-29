@@ -9,6 +9,19 @@
     "geom:bbox":"23.60402,54.58819,23.60402,54.58819",
     "geom:latitude":54.58819,
     "geom:longitude":23.60402,
+    "gn:admin1_code":"59",
+    "gn:admin2_code":"18",
+    "gn:asciiname":"Stasliskiai",
+    "gn:country_code":"LT",
+    "gn:dem":123,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907200,
+    "gn:latitude":54.58819,
+    "gn:longitude":23.60402,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Sta\u0161li\u0161kiai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073595 (Marijampole), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907200: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907200"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036904,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Sta\u0161li\u0161kiai",
     "wof:parent_id":102073595,
     "wof:placetype":"locality",

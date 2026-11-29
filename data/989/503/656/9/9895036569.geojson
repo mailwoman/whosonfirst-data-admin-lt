@@ -9,6 +9,19 @@
     "geom:bbox":"24.92462,55.7905,24.92462,55.7905",
     "geom:latitude":55.7905,
     "geom:longitude":24.92462,
+    "gn:admin1_code":"60",
+    "gn:admin2_code":"57",
+    "gn:asciiname":"Cizovka",
+    "gn:country_code":"LT",
+    "gn:dem":105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906859,
+    "gn:latitude":55.7905,
+    "gn:longitude":24.92462,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"\u010ci\u017eovka",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073705 (Kupi\u0161kis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906859: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906859"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036569,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"\u010ci\u017eovka",
     "wof:parent_id":102073705,
     "wof:placetype":"locality",

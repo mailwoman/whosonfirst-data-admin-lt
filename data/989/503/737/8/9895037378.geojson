@@ -9,6 +9,19 @@
     "geom:bbox":"23.91147,55.44354,23.91147,55.44354",
     "geom:latitude":55.44354,
     "geom:longitude":23.91147,
+    "gn:admin1_code":"57",
+    "gn:admin2_code":"53",
+    "gn:asciiname":"Naujaberze",
+    "gn:country_code":"LT",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13455277,
+    "gn:latitude":55.44354,
+    "gn:longitude":23.91147,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Naujaber\u017e\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073659 (Kedainiai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13455277: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13455277"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037378,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Naujaber\u017e\u0117",
     "wof:parent_id":102073659,
     "wof:placetype":"locality",

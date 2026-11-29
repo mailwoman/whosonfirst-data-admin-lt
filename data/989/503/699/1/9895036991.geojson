@@ -9,6 +9,19 @@
     "geom:bbox":"25.06897,55.36235,25.06897,55.36235",
     "geom:latitude":55.36235,
     "geom:longitude":25.06897,
+    "gn:admin1_code":"64",
+    "gn:admin2_code":"34",
+    "gn:asciiname":"Kalinuvka",
+    "gn:country_code":"LT",
+    "gn:dem":155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907290,
+    "gn:latitude":55.36235,
+    "gn:longitude":25.06897,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Kalinuvka",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073687 (Anyk\u0161ciai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907290: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907290"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036991,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Kalinuvka",
     "wof:parent_id":102073687,
     "wof:placetype":"locality",

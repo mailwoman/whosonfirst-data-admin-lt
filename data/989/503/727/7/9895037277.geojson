@@ -9,6 +9,19 @@
     "geom:bbox":"23.27475,55.32505,23.27475,55.32505",
     "geom:latitude":55.32505,
     "geom:longitude":23.27475,
+    "gn:admin1_code":"57",
+    "gn:admin2_code":"72",
+    "gn:asciiname":"Silvai",
+    "gn:country_code":"LT",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907582,
+    "gn:latitude":55.32505,
+    "gn:longitude":23.27475,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"\u0160ilvai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073651 (Raseiniai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907582: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907582"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037277,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"\u0160ilvai",
     "wof:parent_id":102073651,
     "wof:placetype":"locality",

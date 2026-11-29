@@ -9,6 +9,19 @@
     "geom:bbox":"24.03646,56.29308,24.03646,56.29308",
     "geom:latitude":56.29308,
     "geom:longitude":24.03646,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"65",
+    "gn:asciiname":"Putreliai",
+    "gn:country_code":"LT",
+    "gn:dem":46,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907535,
+    "gn:latitude":56.29308,
+    "gn:longitude":24.03646,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Putreliai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073717 (Pakruojis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907535: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907535"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037230,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Putreliai",
     "wof:parent_id":102073717,
     "wof:placetype":"locality",

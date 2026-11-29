@@ -9,6 +9,19 @@
     "geom:bbox":"24.51508,54.66019,24.51508,54.66019",
     "geom:latitude":54.66019,
     "geom:longitude":24.51508,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"42",
+    "gn:asciiname":"Malinauka II",
+    "gn:country_code":"LT",
+    "gn:dem":186,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906965,
+    "gn:latitude":54.66019,
+    "gn:longitude":24.51508,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Malinauka II",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073613 (Elektrenai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906965"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036674,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Malinauka II",
     "wof:parent_id":102073613,
     "wof:placetype":"locality",

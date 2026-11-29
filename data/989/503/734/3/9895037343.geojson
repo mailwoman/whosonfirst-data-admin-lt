@@ -9,6 +9,19 @@
     "geom:bbox":"24.8307,55.66885,24.8307,55.66885",
     "geom:latitude":55.66885,
     "geom:longitude":24.8307,
+    "gn:admin1_code":"64",
+    "gn:admin2_code":"34",
+    "gn:asciiname":"Pakape",
+    "gn:country_code":"LT",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13430604,
+    "gn:latitude":55.66885,
+    "gn:longitude":24.8307,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Pakap\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073687 (Anyk\u0161ciai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13430604: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13430604"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037343,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Pakap\u0117",
     "wof:parent_id":102073687,
     "wof:placetype":"locality",

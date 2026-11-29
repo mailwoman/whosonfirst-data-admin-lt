@@ -9,6 +9,19 @@
     "geom:bbox":"24.87128,54.18629,24.87128,54.18629",
     "geom:latitude":54.18629,
     "geom:longitude":24.87128,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"85",
+    "gn:asciiname":"Baltapetriai",
+    "gn:country_code":"LT",
+    "gn:dem":169,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906894,
+    "gn:latitude":54.18629,
+    "gn:longitude":24.87128,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Baltapetriai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073597 (\u0160alcininkai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906894: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906894"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036604,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Baltapetriai",
     "wof:parent_id":102073597,
     "wof:placetype":"locality",

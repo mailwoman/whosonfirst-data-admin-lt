@@ -9,6 +9,19 @@
     "geom:bbox":"23.37375,54.28746,23.37375,54.28746",
     "geom:latitude":54.28746,
     "geom:longitude":23.37375,
+    "gn:admin1_code":"56",
+    "gn:admin2_code":"59",
+    "gn:asciiname":"Inkistai",
+    "gn:country_code":"LT",
+    "gn:dem":151,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907603,
+    "gn:latitude":54.28746,
+    "gn:longitude":23.37375,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Inki\u0161tai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073583 (Lazdijai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907603: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907603"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037297,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Inki\u0161tai",
     "wof:parent_id":102073583,
     "wof:placetype":"locality",

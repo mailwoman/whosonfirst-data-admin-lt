@@ -9,6 +9,19 @@
     "geom:bbox":"24.85496,56.06723,24.85496,56.06723",
     "geom:latitude":56.06723,
     "geom:longitude":24.85496,
+    "gn:admin1_code":"60",
+    "gn:admin2_code":"36",
+    "gn:asciiname":"Savuciai",
+    "gn:country_code":"LT",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906856,
+    "gn:latitude":56.06723,
+    "gn:longitude":24.85496,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Savu\u010diai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073727 (Bir\u017eai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906856: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906856"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036566,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Savu\u010diai",
     "wof:parent_id":102073727,
     "wof:placetype":"locality",

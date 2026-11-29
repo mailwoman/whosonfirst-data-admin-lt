@@ -9,6 +9,19 @@
     "geom:bbox":"22.39276,55.82814,22.39276,55.82814",
     "geom:latitude":55.82814,
     "geom:longitude":22.39276,
+    "gn:admin1_code":"63",
+    "gn:admin2_code":"78",
+    "gn:asciiname":"Paberztve",
+    "gn:country_code":"LT",
+    "gn:dem":172,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907607,
+    "gn:latitude":55.82814,
+    "gn:longitude":22.39276,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Paber\u017etv\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073699 (Tel\u0161iai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907607: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907607"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037300,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Paber\u017etv\u0117",
     "wof:parent_id":102073699,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.71579,55.23563,24.71579,55.23563",
     "geom:latitude":55.23563,
     "geom:longitude":24.71579,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"81",
+    "gn:asciiname":"Gojelis",
+    "gn:country_code":"LT",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906833,
+    "gn:latitude":55.23563,
+    "gn:longitude":24.71579,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Gojelis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073663 (Ukmerge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906833: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906833"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036544,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Gojelis",
     "wof:parent_id":102073663,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"21.89154,55.43439,21.89154,55.43439",
     "geom:latitude":55.43439,
     "geom:longitude":21.89154,
+    "gn:admin1_code":"62",
+    "gn:admin2_code":"87",
+    "gn:asciiname":"Susciai",
+    "gn:country_code":"LT",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907633,
+    "gn:latitude":55.43439,
+    "gn:longitude":21.89154,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"\u0160us\u010diai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073655 (\u0160ilale), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907633: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907633"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037326,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"\u0160us\u010diai",
     "wof:parent_id":102073655,
     "wof:placetype":"locality",

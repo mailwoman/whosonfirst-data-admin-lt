@@ -9,6 +9,19 @@
     "geom:bbox":"23.8018,53.98061,23.8018,53.98061",
     "geom:latitude":53.98061,
     "geom:longitude":23.8018,
+    "gn:admin1_code":"56",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Baltosios Ancios HES",
+    "gn:country_code":"LT",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907078,
+    "gn:latitude":53.98061,
+    "gn:longitude":23.8018,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Baltosios An\u010dios HES",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073579 (Druskininkai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907078: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907078"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036785,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Baltosios An\u010dios HES",
     "wof:parent_id":102073579,
     "wof:placetype":"locality",

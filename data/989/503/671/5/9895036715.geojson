@@ -9,6 +9,19 @@
     "geom:bbox":"24.24746,55.14588,24.24746,55.14588",
     "geom:latitude":55.14588,
     "geom:longitude":24.24746,
+    "gn:admin1_code":"57",
+    "gn:admin2_code":"46",
+    "gn:asciiname":"Razuotine",
+    "gn:country_code":"LT",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907007,
+    "gn:latitude":55.14588,
+    "gn:longitude":24.24746,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Ra\u017euotin\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073639 (Jonava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907007: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907007"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036715,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Ra\u017euotin\u0117",
     "wof:parent_id":102073639,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.16445,55.26356,25.16445,55.26356",
     "geom:latitude":55.26356,
     "geom:longitude":25.16445,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"81",
+    "gn:asciiname":"Saltakeliai",
+    "gn:country_code":"LT",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906888,
+    "gn:latitude":55.26356,
+    "gn:longitude":25.16445,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"\u0160altakeliai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073663 (Ukmerge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906888: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906888"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036598,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"\u0160altakeliai",
     "wof:parent_id":102073663,
     "wof:placetype":"locality",

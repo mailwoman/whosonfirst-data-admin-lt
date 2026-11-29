@@ -9,6 +9,19 @@
     "geom:bbox":"24.61805,55.2026,24.61805,55.2026",
     "geom:latitude":55.2026,
     "geom:longitude":24.61805,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"81",
+    "gn:asciiname":"Kvietieniai",
+    "gn:country_code":"LT",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906951,
+    "gn:latitude":55.2026,
+    "gn:longitude":24.61805,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Kvietieniai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073663 (Ukmerge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906951: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906951"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036660,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Kvietieniai",
     "wof:parent_id":102073663,
     "wof:placetype":"locality",

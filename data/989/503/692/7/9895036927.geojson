@@ -9,6 +9,19 @@
     "geom:bbox":"25.00223,55.05839,25.00223,55.05839",
     "geom:latitude":55.05839,
     "geom:longitude":25.00223,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"89",
+    "gn:asciiname":"Seskupe",
+    "gn:country_code":"LT",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907223,
+    "gn:latitude":55.05839,
+    "gn:longitude":25.00223,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"\u0160e\u0161kup\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073633 (\u0160irvintos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907223: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907223"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036927,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"\u0160e\u0161kup\u0117",
     "wof:parent_id":102073633,
     "wof:placetype":"locality",

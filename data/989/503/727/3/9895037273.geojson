@@ -9,6 +9,19 @@
     "geom:bbox":"25.30727,55.30519,25.30727,55.30519",
     "geom:latitude":55.30519,
     "geom:longitude":25.30727,
+    "gn:admin1_code":"64",
+    "gn:admin2_code":"62",
+    "gn:asciiname":"Kuktiskis",
+    "gn:country_code":"LT",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907578,
+    "gn:latitude":55.30519,
+    "gn:longitude":25.30727,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Kukti\u0161kis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073661 (Moletai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907578: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907578"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037273,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Kukti\u0161kis",
     "wof:parent_id":102073661,
     "wof:placetype":"locality",

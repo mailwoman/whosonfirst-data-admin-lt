@@ -9,6 +9,19 @@
     "geom:bbox":"21.31308,56.00394,21.31308,56.00394",
     "geom:latitude":56.00394,
     "geom:longitude":21.31308,
+    "gn:admin1_code":"58",
+    "gn:admin2_code":"56",
+    "gn:asciiname":"Dubasiai",
+    "gn:country_code":"LT",
+    "gn:dem":46,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907563,
+    "gn:latitude":56.00394,
+    "gn:longitude":21.31308,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Duba\u0161iai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073681 (Kretinga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907563: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907563"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037258,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Duba\u0161iai",
     "wof:parent_id":102073681,
     "wof:placetype":"locality",

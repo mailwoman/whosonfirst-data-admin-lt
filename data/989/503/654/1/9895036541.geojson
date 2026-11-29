@@ -9,6 +9,19 @@
     "geom:bbox":"24.73898,55.06834,24.73898,55.06834",
     "geom:latitude":55.06834,
     "geom:longitude":24.73898,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"89",
+    "gn:asciiname":"Markeliskis",
+    "gn:country_code":"LT",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906830,
+    "gn:latitude":55.06834,
+    "gn:longitude":24.73898,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Markeli\u0161kis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073633 (\u0160irvintos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906830: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906830"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036541,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Markeli\u0161kis",
     "wof:parent_id":102073633,
     "wof:placetype":"locality",

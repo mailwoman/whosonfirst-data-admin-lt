@@ -9,6 +9,19 @@
     "geom:bbox":"22.99047,55.59639,22.99047,55.59639",
     "geom:latitude":55.59639,
     "geom:longitude":22.99047,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"54",
+    "gn:asciiname":"Patarvainis",
+    "gn:country_code":"LT",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906901,
+    "gn:latitude":55.59639,
+    "gn:longitude":22.99047,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Patarvainis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073673 (Kelme), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906901: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906901"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036611,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Patarvainis",
     "wof:parent_id":102073673,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.17897,56.12389,25.17897,56.12389",
     "geom:latitude":56.12389,
     "geom:longitude":25.17897,
+    "gn:admin1_code":"60",
+    "gn:admin2_code":"36",
+    "gn:asciiname":"Uznemunis",
+    "gn:country_code":"LT",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907527,
+    "gn:latitude":56.12389,
+    "gn:longitude":25.17897,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"U\u017enemunis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073727 (Bir\u017eai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907527: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907527"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037222,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"U\u017enemunis",
     "wof:parent_id":102073727,
     "wof:placetype":"locality",

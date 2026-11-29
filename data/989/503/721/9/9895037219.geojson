@@ -9,6 +9,19 @@
     "geom:bbox":"23.94677,55.60687,23.94677,55.60687",
     "geom:latitude":55.60687,
     "geom:longitude":23.94677,
+    "gn:admin1_code":"60",
+    "gn:admin2_code":"66",
+    "gn:asciiname":"Erimaiciai",
+    "gn:country_code":"LT",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907524,
+    "gn:latitude":55.60687,
+    "gn:longitude":23.94677,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Erimai\u010diai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073701 (Paneve\u017eys), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907524"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037219,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Erimai\u010diai",
     "wof:parent_id":102073701,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"21.66173,55.27425,21.66173,55.27425",
     "geom:latitude":55.27425,
     "geom:longitude":21.66173,
+    "gn:admin1_code":"58",
+    "gn:admin2_code":"88",
+    "gn:asciiname":"Neusass-Skoeries",
+    "gn:country_code":"LT",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264229,
+    "gn:latitude":55.27425,
+    "gn:longitude":21.66173,
+    "gn:modification_date":"2025-03-13",
+    "gn:name":"Neusass-Sk\u00f6ries",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073641 (\u0160ilute), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264229: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264229"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037332,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Neusass-Sk\u00f6ries",
     "wof:parent_id":102073641,
     "wof:placetype":"locality",

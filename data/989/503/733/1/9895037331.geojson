@@ -9,6 +9,19 @@
     "geom:bbox":"22.7481,54.72908,22.7481,54.72908",
     "geom:latitude":54.72908,
     "geom:longitude":22.7481,
+    "gn:admin1_code":"59",
+    "gn:admin2_code":"39",
+    "gn:asciiname":"Bartschkemen",
+    "gn:country_code":"LT",
+    "gn:dem":60,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13157346,
+    "gn:latitude":54.72908,
+    "gn:longitude":22.7481,
+    "gn:modification_date":"2025-01-08",
+    "gn:name":"Bartschkemen",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073601 (Vilkavi\u0161kis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13157346: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13157346"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037331,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Bartschkemen",
     "wof:parent_id":102073601,
     "wof:placetype":"locality",

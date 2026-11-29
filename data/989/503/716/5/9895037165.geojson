@@ -9,6 +9,19 @@
     "geom:bbox":"23.22769,54.89406,23.22769,54.89406",
     "geom:latitude":54.89406,
     "geom:longitude":23.22769,
+    "gn:admin1_code":"59",
+    "gn:admin2_code":"84",
+    "gn:asciiname":"Girine Kubiliske",
+    "gn:country_code":"LT",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907468,
+    "gn:latitude":54.89406,
+    "gn:longitude":23.22769,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Girin\u0117 Kubili\u0161k\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073619 (\u0160akiai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907468: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907468"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037165,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Girin\u0117 Kubili\u0161k\u0117",
     "wof:parent_id":102073619,
     "wof:placetype":"locality",

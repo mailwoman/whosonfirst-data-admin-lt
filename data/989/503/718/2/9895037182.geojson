@@ -9,6 +9,19 @@
     "geom:bbox":"25.14619,55.20564,25.14619,55.20564",
     "geom:latitude":55.20564,
     "geom:longitude":25.14619,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"81",
+    "gn:asciiname":"Alkine",
+    "gn:country_code":"LT",
+    "gn:dem":149,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907486,
+    "gn:latitude":55.20564,
+    "gn:longitude":25.14619,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Alkin\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073663 (Ukmerge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907486: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907486"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037182,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Alkin\u0117",
     "wof:parent_id":102073663,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.10206,56.13008,23.10206,56.13008",
     "geom:latitude":56.13008,
     "geom:longitude":23.10206,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"91",
+    "gn:asciiname":"Piktaiciai",
+    "gn:country_code":"LT",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13432094,
+    "gn:latitude":56.13008,
+    "gn:longitude":23.10206,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Piktai\u010diai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073703 (\u0160iauliai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13432094: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13432094"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037358,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Piktai\u010diai",
     "wof:parent_id":102073703,
     "wof:placetype":"locality",

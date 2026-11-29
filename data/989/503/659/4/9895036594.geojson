@@ -9,6 +9,19 @@
     "geom:bbox":"23.58716,54.8046,23.58716,54.8046",
     "geom:latitude":54.8046,
     "geom:longitude":23.58716,
+    "gn:admin1_code":"59",
+    "gn:admin2_code":"58",
+    "gn:asciiname":"Kajackai",
+    "gn:country_code":"LT",
+    "gn:dem":94,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906884,
+    "gn:latitude":54.8046,
+    "gn:longitude":23.58716,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Kajackai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073607 (Kazlu Ruda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906884: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906884"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036594,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Kajackai",
     "wof:parent_id":102073607,
     "wof:placetype":"locality",

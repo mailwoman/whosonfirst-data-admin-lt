@@ -9,6 +9,19 @@
     "geom:bbox":"22.68688,56.13441,22.68688,56.13441",
     "geom:latitude":56.13441,
     "geom:longitude":22.68688,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"32",
+    "gn:asciiname":"Dilbyciai",
+    "gn:country_code":"LT",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907302,
+    "gn:latitude":56.13441,
+    "gn:longitude":22.68688,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Dilby\u010diai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073715 (Akmene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907302: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907302"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037003,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Dilby\u010diai",
     "wof:parent_id":102073715,
     "wof:placetype":"locality",

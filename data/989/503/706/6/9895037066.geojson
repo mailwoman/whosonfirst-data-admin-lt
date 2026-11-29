@@ -9,6 +9,19 @@
     "geom:bbox":"24.47371,54.64539,24.47371,54.64539",
     "geom:latitude":54.64539,
     "geom:longitude":24.47371,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"42",
+    "gn:asciiname":"Migliniskes",
+    "gn:country_code":"LT",
+    "gn:dem":190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907366,
+    "gn:latitude":54.64539,
+    "gn:longitude":24.47371,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Miglini\u0161k\u0117s",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073613 (Elektrenai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907366: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907366"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037066,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Miglini\u0161k\u0117s",
     "wof:parent_id":102073613,
     "wof:placetype":"locality",

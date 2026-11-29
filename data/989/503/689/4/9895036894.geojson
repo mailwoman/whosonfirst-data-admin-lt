@@ -9,6 +9,19 @@
     "geom:bbox":"26.26715,55.30019,26.26715,55.30019",
     "geom:latitude":55.30019,
     "geom:longitude":26.26715,
+    "gn:admin1_code":"64",
+    "gn:admin2_code":"45",
+    "gn:asciiname":"Maskoliske",
+    "gn:country_code":"LT",
+    "gn:dem":244,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907190,
+    "gn:latitude":55.30019,
+    "gn:longitude":26.26715,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Maskoli\u0161k\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073685 (Ignalina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907190: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907190"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036894,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Maskoli\u0161k\u0117",
     "wof:parent_id":102073685,
     "wof:placetype":"locality",

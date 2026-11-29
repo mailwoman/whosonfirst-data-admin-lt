@@ -9,6 +9,19 @@
     "geom:bbox":"26.38388,55.22469,26.38388,55.22469",
     "geom:latitude":55.22469,
     "geom:longitude":26.38388,
+    "gn:admin1_code":"64",
+    "gn:admin2_code":"45",
+    "gn:asciiname":"Dantiske",
+    "gn:country_code":"LT",
+    "gn:dem":167,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906828,
+    "gn:latitude":55.22469,
+    "gn:longitude":26.38388,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Danti\u0161k\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073685 (Ignalina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906828: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906828"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036539,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Danti\u0161k\u0117",
     "wof:parent_id":102073685,
     "wof:placetype":"locality",

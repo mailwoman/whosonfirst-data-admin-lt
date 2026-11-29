@@ -9,6 +9,19 @@
     "geom:bbox":"25.1145,55.55598,25.1145,55.55598",
     "geom:latitude":55.55598,
     "geom:longitude":25.1145,
+    "gn:admin1_code":"64",
+    "gn:admin2_code":"34",
+    "gn:asciiname":"Seimyniskeliai",
+    "gn:country_code":"LT",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13430606,
+    "gn:latitude":55.55598,
+    "gn:longitude":25.1145,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"\u0160eimyni\u0161k\u0117liai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073687 (Anyk\u0161ciai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13430606: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13430606"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037344,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"\u0160eimyni\u0161k\u0117liai",
     "wof:parent_id":102073687,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.5108,56.24037,23.5108,56.24037",
     "geom:latitude":56.24037,
     "geom:longitude":23.5108,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"47",
+    "gn:asciiname":"Sliupiskes",
+    "gn:country_code":"LT",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907131,
+    "gn:latitude":56.24037,
+    "gn:longitude":23.5108,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"\u0160li\u016bpi\u0161k\u0117s",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073723 (Joni\u0161kis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907131: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907131"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036836,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"\u0160li\u016bpi\u0161k\u0117s",
     "wof:parent_id":102073723,
     "wof:placetype":"locality",

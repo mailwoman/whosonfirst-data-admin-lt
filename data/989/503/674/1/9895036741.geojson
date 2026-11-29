@@ -9,6 +9,19 @@
     "geom:bbox":"24.738,55.01169,24.738,55.01169",
     "geom:latitude":55.01169,
     "geom:longitude":24.738,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"89",
+    "gn:asciiname":"Moliupe",
+    "gn:country_code":"LT",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907034,
+    "gn:latitude":55.01169,
+    "gn:longitude":24.738,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Moliup\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073633 (\u0160irvintos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907034: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907034"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036741,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Moliup\u0117",
     "wof:parent_id":102073633,
     "wof:placetype":"locality",

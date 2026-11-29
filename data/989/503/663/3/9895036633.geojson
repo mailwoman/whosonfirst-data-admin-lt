@@ -9,6 +9,19 @@
     "geom:bbox":"25.90192,55.63276,25.90192,55.63276",
     "geom:latitude":55.63276,
     "geom:longitude":25.90192,
+    "gn:admin1_code":"64",
+    "gn:admin2_code":"43",
+    "gn:asciiname":"Kruopeliai",
+    "gn:country_code":"LT",
+    "gn:dem":164,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906924,
+    "gn:latitude":55.63276,
+    "gn:longitude":25.90192,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Kruopeliai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073709 (Zarasai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906924: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906924"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036633,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Kruopeliai",
     "wof:parent_id":102073709,
     "wof:placetype":"locality",

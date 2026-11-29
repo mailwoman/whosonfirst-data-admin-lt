@@ -9,6 +9,19 @@
     "geom:bbox":"26.40811,55.63869,26.40811,55.63869",
     "geom:latitude":55.63869,
     "geom:longitude":26.40811,
+    "gn:admin1_code":"64",
+    "gn:admin2_code":"43",
+    "gn:asciiname":"Mizereniske",
+    "gn:country_code":"LT",
+    "gn:dem":154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907566,
+    "gn:latitude":55.63869,
+    "gn:longitude":26.40811,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Mizereni\u0161k\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073709 (Zarasai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907566: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907566"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037261,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Mizereni\u0161k\u0117",
     "wof:parent_id":102073709,
     "wof:placetype":"locality",

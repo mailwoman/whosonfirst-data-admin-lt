@@ -9,6 +9,19 @@
     "geom:bbox":"22.79312,54.37915,22.79312,54.37915",
     "geom:latitude":54.37915,
     "geom:longitude":22.79312,
+    "gn:admin1_code":"59",
+    "gn:admin2_code":"39",
+    "gn:asciiname":"Baksiskiai",
+    "gn:country_code":"LT",
+    "gn:dem":238,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906866,
+    "gn:latitude":54.37915,
+    "gn:longitude":22.79312,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Bak\u0161i\u0161kiai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073601 (Vilkavi\u0161kis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906866: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906866"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036576,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Bak\u0161i\u0161kiai",
     "wof:parent_id":102073601,
     "wof:placetype":"locality",

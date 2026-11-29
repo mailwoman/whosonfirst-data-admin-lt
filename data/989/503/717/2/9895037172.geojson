@@ -9,6 +9,19 @@
     "geom:bbox":"22.46313,55.47379,22.46313,55.47379",
     "geom:latitude":55.47379,
     "geom:longitude":22.46313,
+    "gn:admin1_code":"62",
+    "gn:admin2_code":"87",
+    "gn:asciiname":"Geguzes",
+    "gn:country_code":"LT",
+    "gn:dem":176,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907475,
+    "gn:latitude":55.47379,
+    "gn:longitude":22.46313,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Gegu\u017e\u0117s",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073655 (\u0160ilale), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907475: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907475"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037172,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Gegu\u017e\u0117s",
     "wof:parent_id":102073655,
     "wof:placetype":"locality",

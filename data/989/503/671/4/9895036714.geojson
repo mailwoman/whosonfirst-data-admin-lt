@@ -9,6 +9,19 @@
     "geom:bbox":"22.4468,55.5479,22.4468,55.5479",
     "geom:latitude":55.5479,
     "geom:longitude":22.4468,
+    "gn:admin1_code":"62",
+    "gn:admin2_code":"87",
+    "gn:asciiname":"Siukseliai",
+    "gn:country_code":"LT",
+    "gn:dem":145,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907006,
+    "gn:latitude":55.5479,
+    "gn:longitude":22.4468,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"\u0160iuk\u0161eliai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073655 (\u0160ilale), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907006: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907006"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036714,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"\u0160iuk\u0161eliai",
     "wof:parent_id":102073655,
     "wof:placetype":"locality",

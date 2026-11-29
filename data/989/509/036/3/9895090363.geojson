@@ -9,6 +9,19 @@
     "geom:bbox":"24.14784,56.24721,24.14784,56.24721",
     "geom:latitude":56.24721,
     "geom:longitude":24.14784,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"65",
+    "gn:asciiname":"Sumyliai",
+    "gn:country_code":"LT",
+    "gn:dem":52,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907087,
+    "gn:latitude":56.24721,
+    "gn:longitude":24.14784,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"\u0160umyliai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685755 (\u0160iauliai), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907087: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907087"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090363,
-    "wof:lastmodified":1795746219,
+    "wof:lastmodified":1795932850,
     "wof:name":"\u0160umyliai",
     "wof:parent_id":85685755,
     "wof:placetype":"locality",

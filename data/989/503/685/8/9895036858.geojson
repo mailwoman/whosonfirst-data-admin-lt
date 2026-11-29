@@ -9,6 +9,19 @@
     "geom:bbox":"24.75428,55.21763,24.75428,55.21763",
     "geom:latitude":55.21763,
     "geom:longitude":24.75428,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"81",
+    "gn:asciiname":"Vytinele",
+    "gn:country_code":"LT",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907153,
+    "gn:latitude":55.21763,
+    "gn:longitude":24.75428,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Vytin\u0117l\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073663 (Ukmerge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907153: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907153"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036858,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Vytin\u0117l\u0117",
     "wof:parent_id":102073663,
     "wof:placetype":"locality",

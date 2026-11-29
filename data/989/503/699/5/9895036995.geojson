@@ -9,6 +9,19 @@
     "geom:bbox":"23.73932,54.04263,23.73932,54.04263",
     "geom:latitude":54.04263,
     "geom:longitude":23.73932,
+    "gn:admin1_code":"56",
+    "gn:admin2_code":"59",
+    "gn:asciiname":"Pseima",
+    "gn:country_code":"LT",
+    "gn:dem":119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907294,
+    "gn:latitude":54.04263,
+    "gn:longitude":23.73932,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"P\u0161eima",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073583 (Lazdijai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907294: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907294"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036995,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"P\u0161eima",
     "wof:parent_id":102073583,
     "wof:placetype":"locality",

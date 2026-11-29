@@ -9,6 +9,19 @@
     "geom:bbox":"26.37923,55.27094,26.37923,55.27094",
     "geom:latitude":55.27094,
     "geom:longitude":26.37923,
+    "gn:admin1_code":"64",
+    "gn:admin2_code":"45",
+    "gn:asciiname":"Pasmele",
+    "gn:country_code":"LT",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907138,
+    "gn:latitude":55.27094,
+    "gn:longitude":26.37923,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Pasm\u0117l\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073685 (Ignalina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907138"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036843,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Pasm\u0117l\u0117",
     "wof:parent_id":102073685,
     "wof:placetype":"locality",
