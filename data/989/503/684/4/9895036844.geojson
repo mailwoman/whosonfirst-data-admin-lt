@@ -9,6 +9,19 @@
     "geom:bbox":"23.18136,56.09478,23.18136,56.09478",
     "geom:latitude":56.09478,
     "geom:longitude":23.18136,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"91",
+    "gn:asciiname":"Rakandziai",
+    "gn:country_code":"LT",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907139,
+    "gn:latitude":56.09478,
+    "gn:longitude":23.18136,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Rakand\u017eiai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073703 (\u0160iauliai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907139"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036844,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Rakand\u017eiai",
     "wof:parent_id":102073703,
     "wof:placetype":"locality",

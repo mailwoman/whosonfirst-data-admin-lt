@@ -9,6 +9,19 @@
     "geom:bbox":"25.16528,55.21471,25.16528,55.21471",
     "geom:latitude":55.21471,
     "geom:longitude":25.16528,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"81",
+    "gn:asciiname":"Juodakiai",
+    "gn:country_code":"LT",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907075,
+    "gn:latitude":55.21471,
+    "gn:longitude":25.16528,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Juodakiai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073663 (Ukmerge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907075"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036782,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Juodakiai",
     "wof:parent_id":102073663,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.15884,54.79592,25.15884,54.79592",
     "geom:latitude":54.79592,
     "geom:longitude":25.15884,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"41",
+    "gn:asciiname":"Riese",
+    "gn:country_code":"LT",
+    "gn:dem":179,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13431174,
+    "gn:latitude":54.79592,
+    "gn:longitude":25.15884,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Rie\u0161\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073629 (Vilnius), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13431174: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13431174"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037346,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Rie\u0161\u0117",
     "wof:parent_id":102073629,
     "wof:placetype":"locality",

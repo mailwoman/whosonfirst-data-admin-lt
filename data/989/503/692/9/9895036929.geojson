@@ -9,6 +9,19 @@
     "geom:bbox":"24.00614,55.91075,24.00614,55.91075",
     "geom:latitude":55.91075,
     "geom:longitude":24.00614,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"65",
+    "gn:asciiname":"Rymiskis",
+    "gn:country_code":"LT",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907225,
+    "gn:latitude":55.91075,
+    "gn:longitude":24.00614,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Rymi\u0161kis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073717 (Pakruojis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907225: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907225"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036929,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Rymi\u0161kis",
     "wof:parent_id":102073717,
     "wof:placetype":"locality",

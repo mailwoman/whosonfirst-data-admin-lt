@@ -9,6 +9,19 @@
     "geom:bbox":"23.40488,55.13227,23.40488,55.13227",
     "geom:latitude":55.13227,
     "geom:longitude":23.40488,
+    "gn:admin1_code":"62",
+    "gn:admin2_code":"94",
+    "gn:asciiname":"Eimutiske",
+    "gn:country_code":"LT",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907271,
+    "gn:latitude":55.13227,
+    "gn:longitude":23.40488,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Eimuti\u0161k\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073631 (Jurbarkas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907271: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907271"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036972,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Eimuti\u0161k\u0117",
     "wof:parent_id":102073631,
     "wof:placetype":"locality",

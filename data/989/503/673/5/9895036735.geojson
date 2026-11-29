@@ -9,6 +9,19 @@
     "geom:bbox":"22.89099,56.04309,22.89099,56.04309",
     "geom:latitude":56.04309,
     "geom:longitude":22.89099,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"91",
+    "gn:asciiname":"Ozkenai",
+    "gn:country_code":"LT",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907028,
+    "gn:latitude":56.04309,
+    "gn:longitude":22.89099,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"O\u017ek\u0117nai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073703 (\u0160iauliai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907028: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907028"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036735,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"O\u017ek\u0117nai",
     "wof:parent_id":102073703,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.70351,55.62564,24.70351,55.62564",
     "geom:latitude":55.62564,
     "geom:longitude":24.70351,
+    "gn:admin1_code":"60",
+    "gn:admin2_code":"66",
+    "gn:asciiname":"Gristupys",
+    "gn:country_code":"LT",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907219,
+    "gn:latitude":55.62564,
+    "gn:longitude":24.70351,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Gristupys",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073701 (Paneve\u017eys), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907219: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907219"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036923,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Gristupys",
     "wof:parent_id":102073701,
     "wof:placetype":"locality",

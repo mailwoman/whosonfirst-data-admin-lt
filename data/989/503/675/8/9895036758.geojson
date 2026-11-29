@@ -9,6 +9,19 @@
     "geom:bbox":"23.75554,56.17302,23.75554,56.17302",
     "geom:latitude":56.17302,
     "geom:longitude":23.75554,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"65",
+    "gn:asciiname":"Bubstai",
+    "gn:country_code":"LT",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907051,
+    "gn:latitude":56.17302,
+    "gn:longitude":23.75554,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Bub\u0161tai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073717 (Pakruojis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907051: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907051"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036758,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Bub\u0161tai",
     "wof:parent_id":102073717,
     "wof:placetype":"locality",

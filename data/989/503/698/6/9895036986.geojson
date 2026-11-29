@@ -9,6 +9,19 @@
     "geom:bbox":"25.64545,54.77206,25.64545,54.77206",
     "geom:latitude":54.77206,
     "geom:longitude":25.64545,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"41",
+    "gn:asciiname":"Bogudienkai",
+    "gn:country_code":"LT",
+    "gn:dem":170,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907285,
+    "gn:latitude":54.77206,
+    "gn:longitude":25.64545,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Bogudienkai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073629 (Vilnius), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907285: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907285"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036986,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Bogudienkai",
     "wof:parent_id":102073629,
     "wof:placetype":"locality",

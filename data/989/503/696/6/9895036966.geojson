@@ -9,6 +9,19 @@
     "geom:bbox":"24.992,55.96121,24.992,55.96121",
     "geom:latitude":55.96121,
     "geom:longitude":24.992,
+    "gn:admin1_code":"60",
+    "gn:admin2_code":"57",
+    "gn:asciiname":"Auliskis",
+    "gn:country_code":"LT",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907265,
+    "gn:latitude":55.96121,
+    "gn:longitude":24.992,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Auli\u0161kis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073705 (Kupi\u0161kis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907265: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907265"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036966,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Auli\u0161kis",
     "wof:parent_id":102073705,
     "wof:placetype":"locality",

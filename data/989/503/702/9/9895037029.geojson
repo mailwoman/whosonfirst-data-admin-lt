@@ -9,6 +9,19 @@
     "geom:bbox":"24.181,55.41211,24.181,55.41211",
     "geom:latitude":55.41211,
     "geom:longitude":24.181,
+    "gn:admin1_code":"57",
+    "gn:admin2_code":"53",
+    "gn:asciiname":"Padegiai",
+    "gn:country_code":"LT",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907329,
+    "gn:latitude":55.41211,
+    "gn:longitude":24.181,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Pad\u0117giai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073659 (Kedainiai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907329: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907329"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037029,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Pad\u0117giai",
     "wof:parent_id":102073659,
     "wof:placetype":"locality",

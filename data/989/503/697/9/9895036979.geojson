@@ -9,6 +9,19 @@
     "geom:bbox":"25.21046,55.26372,25.21046,55.26372",
     "geom:latitude":55.26372,
     "geom:longitude":25.21046,
+    "gn:admin1_code":"64",
+    "gn:admin2_code":"62",
+    "gn:asciiname":"Dvarniskis",
+    "gn:country_code":"LT",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907278,
+    "gn:latitude":55.26372,
+    "gn:longitude":25.21046,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Dvarni\u0161kis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073661 (Moletai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907278: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907278"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036979,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Dvarni\u0161kis",
     "wof:parent_id":102073661,
     "wof:placetype":"locality",

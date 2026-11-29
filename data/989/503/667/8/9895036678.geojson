@@ -9,6 +9,19 @@
     "geom:bbox":"21.28705,56.06385,21.28705,56.06385",
     "geom:latitude":56.06385,
     "geom:longitude":21.28705,
+    "gn:admin1_code":"58",
+    "gn:admin2_code":"56",
+    "gn:asciiname":"Ezkepiai",
+    "gn:country_code":"LT",
+    "gn:dem":44,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906969,
+    "gn:latitude":56.06385,
+    "gn:longitude":21.28705,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"E\u017ekepiai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073681 (Kretinga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906969: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906969"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036678,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"E\u017ekepiai",
     "wof:parent_id":102073681,
     "wof:placetype":"locality",

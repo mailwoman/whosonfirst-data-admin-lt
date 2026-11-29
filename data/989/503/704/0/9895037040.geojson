@@ -9,6 +9,19 @@
     "geom:bbox":"24.39156,56.12323,24.39156,56.12323",
     "geom:latitude":56.12323,
     "geom:longitude":24.39156,
+    "gn:admin1_code":"60",
+    "gn:admin2_code":"67",
+    "gn:asciiname":"Kildiskis",
+    "gn:country_code":"LT",
+    "gn:dem":51,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907340,
+    "gn:latitude":56.12323,
+    "gn:longitude":24.39156,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Kildi\u0161kis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073719 (Pasvalys), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907340: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907340"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037040,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Kildi\u0161kis",
     "wof:parent_id":102073719,
     "wof:placetype":"locality",

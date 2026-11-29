@@ -9,6 +9,19 @@
     "geom:bbox":"25.05851,54.24678,25.05851,54.24678",
     "geom:latitude":54.24678,
     "geom:longitude":25.05851,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"85",
+    "gn:asciiname":"Miknakiemis",
+    "gn:country_code":"LT",
+    "gn:dem":188,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907570,
+    "gn:latitude":54.24678,
+    "gn:longitude":25.05851,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Miknakiemis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073597 (\u0160alcininkai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907570: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907570"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037265,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Miknakiemis",
     "wof:parent_id":102073597,
     "wof:placetype":"locality",

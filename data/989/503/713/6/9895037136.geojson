@@ -9,6 +9,19 @@
     "geom:bbox":"23.98408,54.98177,23.98408,54.98177",
     "geom:latitude":54.98177,
     "geom:longitude":23.98408,
+    "gn:admin1_code":"57",
+    "gn:admin2_code":"52",
+    "gn:asciiname":"Stavisciai",
+    "gn:country_code":"LT",
+    "gn:dem":72,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907437,
+    "gn:latitude":54.98177,
+    "gn:longitude":23.98408,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Stavi\u0161\u010diai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073625 (Kaunas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907437: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907437"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037136,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Stavi\u0161\u010diai",
     "wof:parent_id":102073625,
     "wof:placetype":"locality",

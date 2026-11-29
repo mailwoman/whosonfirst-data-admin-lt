@@ -9,6 +9,19 @@
     "geom:bbox":"21.96125,55.70033,21.96125,55.70033",
     "geom:latitude":55.70033,
     "geom:longitude":21.96125,
+    "gn:admin1_code":"63",
+    "gn:admin2_code":"74",
+    "gn:asciiname":"Meinartai",
+    "gn:country_code":"LT",
+    "gn:dem":105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906997,
+    "gn:latitude":55.70033,
+    "gn:longitude":21.96125,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Meinartai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073669 (Rietavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906997: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906997"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036705,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Meinartai",
     "wof:parent_id":102073669,
     "wof:placetype":"locality",

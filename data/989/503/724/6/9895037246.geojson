@@ -9,6 +9,19 @@
     "geom:bbox":"23.26613,55.59342,23.26613,55.59342",
     "geom:latitude":55.59342,
     "geom:longitude":23.26613,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"54",
+    "gn:asciiname":"Krucai",
+    "gn:country_code":"LT",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907551,
+    "gn:latitude":55.59342,
+    "gn:longitude":23.26613,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Kru\u010dai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073673 (Kelme), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907551: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907551"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037246,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Kru\u010dai",
     "wof:parent_id":102073673,
     "wof:placetype":"locality",

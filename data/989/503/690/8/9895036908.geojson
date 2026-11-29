@@ -9,6 +9,19 @@
     "geom:bbox":"22.98458,55.4202,22.98458,55.4202",
     "geom:latitude":55.4202,
     "geom:longitude":22.98458,
+    "gn:admin1_code":"57",
+    "gn:admin2_code":"72",
+    "gn:asciiname":"Pakerulis",
+    "gn:country_code":"LT",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907204,
+    "gn:latitude":55.4202,
+    "gn:longitude":22.98458,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Paker\u016blis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073651 (Raseiniai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907204: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907204"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036908,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Paker\u016blis",
     "wof:parent_id":102073651,
     "wof:placetype":"locality",

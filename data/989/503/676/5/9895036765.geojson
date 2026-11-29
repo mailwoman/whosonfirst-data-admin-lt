@@ -9,6 +9,19 @@
     "geom:bbox":"26.53046,55.60262,26.53046,55.60262",
     "geom:latitude":55.60262,
     "geom:longitude":26.53046,
+    "gn:admin1_code":"64",
+    "gn:admin2_code":"30",
+    "gn:asciiname":"Babrusa",
+    "gn:country_code":"LT",
+    "gn:dem":151,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907058,
+    "gn:latitude":55.60262,
+    "gn:longitude":26.53046,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Babr\u016b\u0161a",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073691 (Visaginas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907058: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907058"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036765,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Babr\u016b\u0161a",
     "wof:parent_id":102073691,
     "wof:placetype":"locality",

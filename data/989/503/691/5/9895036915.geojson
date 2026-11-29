@@ -9,6 +9,19 @@
     "geom:bbox":"23.93388,54.35955,23.93388,54.35955",
     "geom:latitude":54.35955,
     "geom:longitude":23.93388,
+    "gn:admin1_code":"56",
+    "gn:admin2_code":"33",
+    "gn:asciiname":"Vovos",
+    "gn:country_code":"LT",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907211,
+    "gn:latitude":54.35955,
+    "gn:longitude":23.93388,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Vovos",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1175612921 (Alytus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907211: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907211"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036915,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Vovos",
     "wof:parent_id":1175612921,
     "wof:placetype":"locality",

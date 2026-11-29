@@ -9,6 +9,19 @@
     "geom:bbox":"25.39101,56.13192,25.39101,56.13192",
     "geom:latitude":56.13192,
     "geom:longitude":25.39101,
+    "gn:admin1_code":"60",
+    "gn:admin2_code":"73",
+    "gn:asciiname":"Ginociai",
+    "gn:country_code":"LT",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907480,
+    "gn:latitude":56.13192,
+    "gn:longitude":25.39101,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Gino\u010diai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073721 (Roki\u0161kis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907480: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907480"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037177,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Gino\u010diai",
     "wof:parent_id":102073721,
     "wof:placetype":"locality",

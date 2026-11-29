@@ -9,6 +9,19 @@
     "geom:bbox":"23.17245,54.60299,23.17245,54.60299",
     "geom:latitude":54.60299,
     "geom:longitude":23.17245,
+    "gn:admin1_code":"59",
+    "gn:admin2_code":"39",
+    "gn:asciiname":"Pavilkaujai",
+    "gn:country_code":"LT",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907317,
+    "gn:latitude":54.60299,
+    "gn:longitude":23.17245,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Pavilkaujai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073601 (Vilkavi\u0161kis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907317: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907317"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037018,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Pavilkaujai",
     "wof:parent_id":102073601,
     "wof:placetype":"locality",

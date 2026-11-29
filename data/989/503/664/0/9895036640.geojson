@@ -9,6 +9,19 @@
     "geom:bbox":"22.66004,55.27297,22.66004,55.27297",
     "geom:latitude":55.27297,
     "geom:longitude":22.66004,
+    "gn:admin1_code":"62",
+    "gn:admin2_code":"94",
+    "gn:asciiname":"Ropyne",
+    "gn:country_code":"LT",
+    "gn:dem":52,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906931,
+    "gn:latitude":55.27297,
+    "gn:longitude":22.66004,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Ropyn\u0117",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073631 (Jurbarkas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906931: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906931"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036640,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Ropyn\u0117",
     "wof:parent_id":102073631,
     "wof:placetype":"locality",

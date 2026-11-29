@@ -9,6 +9,19 @@
     "geom:bbox":"25.50463,54.34255,25.50463,54.34255",
     "geom:latitude":54.34255,
     "geom:longitude":25.50463,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"85",
+    "gn:asciiname":"Klynai",
+    "gn:country_code":"LT",
+    "gn:dem":214,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906840,
+    "gn:latitude":54.34255,
+    "gn:longitude":25.50463,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Klynai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073597 (\u0160alcininkai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906840: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906840"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036551,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Klynai",
     "wof:parent_id":102073597,
     "wof:placetype":"locality",

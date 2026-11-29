@@ -9,6 +9,19 @@
     "geom:bbox":"26.31265,55.14052,26.31265,55.14052",
     "geom:latitude":55.14052,
     "geom:longitude":26.31265,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"86",
+    "gn:asciiname":"Cibulskai",
+    "gn:country_code":"LT",
+    "gn:dem":217,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907579,
+    "gn:latitude":55.14052,
+    "gn:longitude":26.31265,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Cibulskai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073665 (\u0160vencionys), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907579: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907579"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037274,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Cibulskai",
     "wof:parent_id":102073665,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.01759,54.18979,24.01759,54.18979",
     "geom:latitude":54.18979,
     "geom:longitude":24.01759,
+    "gn:admin1_code":"56",
+    "gn:admin2_code":"33",
+    "gn:asciiname":"Druskininkai",
+    "gn:country_code":"LT",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11308576,
+    "gn:latitude":54.18979,
+    "gn:longitude":24.01759,
+    "gn:modification_date":"2021-04-26",
+    "gn:name":"Druskininkai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1175612921 (Alytus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11308576: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11308576"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036495,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Druskininkai",
     "wof:parent_id":1175612921,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.20805,54.82103,25.20805,54.82103",
     "geom:latitude":54.82103,
     "geom:longitude":25.20805,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"41",
+    "gn:asciiname":"Gudeliai",
+    "gn:country_code":"LT",
+    "gn:dem":169,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":599090,
+    "gn:latitude":54.82103,
+    "gn:longitude":25.20805,
+    "gn:modification_date":"2021-04-26",
+    "gn:name":"Gudeliai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073629 (Vilnius), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 599090: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/599090"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036493,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Gudeliai",
     "wof:parent_id":102073629,
     "wof:placetype":"locality",

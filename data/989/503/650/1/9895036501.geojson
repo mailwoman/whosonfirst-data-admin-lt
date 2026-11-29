@@ -9,6 +9,19 @@
     "geom:bbox":"23.21897,55.67346,23.21897,55.67346",
     "geom:latitude":55.67346,
     "geom:longitude":23.21897,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"54",
+    "gn:asciiname":"Simsa",
+    "gn:country_code":"LT",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12906790,
+    "gn:latitude":55.67346,
+    "gn:longitude":23.21897,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"\u0160im\u0161a",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073673 (Kelme), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12906790: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12906790"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036501,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"\u0160im\u0161a",
     "wof:parent_id":102073673,
     "wof:placetype":"locality",

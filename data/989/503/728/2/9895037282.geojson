@@ -9,6 +9,19 @@
     "geom:bbox":"24.82178,55.71836,24.82178,55.71836",
     "geom:latitude":55.71836,
     "geom:longitude":24.82178,
+    "gn:admin1_code":"64",
+    "gn:admin2_code":"34",
+    "gn:asciiname":"Pelysos II",
+    "gn:country_code":"LT",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907587,
+    "gn:latitude":55.71836,
+    "gn:longitude":24.82178,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Pely\u0161os II",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073687 (Anyk\u0161ciai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907587: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907587"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037282,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Pely\u0161os II",
     "wof:parent_id":102073687,
     "wof:placetype":"locality",

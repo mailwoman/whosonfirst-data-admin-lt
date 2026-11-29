@@ -9,6 +9,19 @@
     "geom:bbox":"22.59715,55.78792,22.59715,55.78792",
     "geom:latitude":55.78792,
     "geom:longitude":22.59715,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"54",
+    "gn:asciiname":"Dvarvieciai",
+    "gn:country_code":"LT",
+    "gn:dem":177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13431645,
+    "gn:latitude":55.78792,
+    "gn:longitude":22.59715,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Dvarvie\u010diai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073673 (Kelme), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13431645: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13431645"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037352,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Dvarvie\u010diai",
     "wof:parent_id":102073673,
     "wof:placetype":"locality",

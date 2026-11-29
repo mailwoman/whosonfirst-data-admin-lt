@@ -9,6 +9,19 @@
     "geom:bbox":"23.70281,56.08381,23.70281,56.08381",
     "geom:latitude":56.08381,
     "geom:longitude":23.70281,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"65",
+    "gn:asciiname":"Naujapamusis",
+    "gn:country_code":"LT",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907426,
+    "gn:latitude":56.08381,
+    "gn:longitude":23.70281,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Naujapam\u016b\u0161is",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073717 (Pakruojis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907426: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907426"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037126,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Naujapam\u016b\u0161is",
     "wof:parent_id":102073717,
     "wof:placetype":"locality",

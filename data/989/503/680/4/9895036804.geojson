@@ -9,6 +9,19 @@
     "geom:bbox":"24.74466,55.47615,24.74466,55.47615",
     "geom:latitude":55.47615,
     "geom:longitude":24.74466,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"81",
+    "gn:asciiname":"Jusiskis II",
+    "gn:country_code":"LT",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907099,
+    "gn:latitude":55.47615,
+    "gn:longitude":24.74466,
+    "gn:modification_date":"2024-10-02",
+    "gn:name":"Jusi\u0161kis II",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073663 (Ukmerge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907099: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907099"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036804,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Jusi\u0161kis II",
     "wof:parent_id":102073663,
     "wof:placetype":"locality",

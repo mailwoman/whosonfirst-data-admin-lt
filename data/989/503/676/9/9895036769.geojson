@@ -9,6 +9,19 @@
     "geom:bbox":"23.97302,55.46231,23.97302,55.46231",
     "geom:latitude":55.46231,
     "geom:longitude":23.97302,
+    "gn:admin1_code":"57",
+    "gn:admin2_code":"53",
+    "gn:asciiname":"Jogniskiai",
+    "gn:country_code":"LT",
+    "gn:dem":72,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907062,
+    "gn:latitude":55.46231,
+    "gn:longitude":23.97302,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Jogni\u0161kiai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073659 (Kedainiai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907062: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907062"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036769,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Jogni\u0161kiai",
     "wof:parent_id":102073659,
     "wof:placetype":"locality",

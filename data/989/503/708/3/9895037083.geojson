@@ -9,6 +9,19 @@
     "geom:bbox":"21.67367,55.46831,21.67367,55.46831",
     "geom:latitude":55.46831,
     "geom:longitude":21.67367,
+    "gn:admin1_code":"58",
+    "gn:admin2_code":"88",
+    "gn:asciiname":"Meizeliai",
+    "gn:country_code":"LT",
+    "gn:dem":41,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907383,
+    "gn:latitude":55.46831,
+    "gn:longitude":21.67367,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Mei\u017eeliai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073641 (\u0160ilute), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907383: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907383"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037083,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Mei\u017eeliai",
     "wof:parent_id":102073641,
     "wof:placetype":"locality",

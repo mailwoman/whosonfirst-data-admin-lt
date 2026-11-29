@@ -9,6 +9,19 @@
     "geom:bbox":"24.27786,54.38997,24.27786,54.38997",
     "geom:latitude":54.38997,
     "geom:longitude":24.27786,
+    "gn:admin1_code":"56",
+    "gn:admin2_code":"33",
+    "gn:asciiname":"Majauka",
+    "gn:country_code":"LT",
+    "gn:dem":157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907617,
+    "gn:latitude":54.38997,
+    "gn:longitude":24.27786,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Majauka",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1175612921 (Alytus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907617: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907617"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037310,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Majauka",
     "wof:parent_id":1175612921,
     "wof:placetype":"locality",

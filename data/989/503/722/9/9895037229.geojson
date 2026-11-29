@@ -9,6 +9,19 @@
     "geom:bbox":"22.4066,55.95378,22.4066,55.95378",
     "geom:latitude":55.95378,
     "geom:longitude":22.4066,
+    "gn:admin1_code":"63",
+    "gn:admin2_code":"78",
+    "gn:asciiname":"Ilgines",
+    "gn:country_code":"LT",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907534,
+    "gn:latitude":55.95378,
+    "gn:longitude":22.4066,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Ilgin\u0117s",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073699 (Tel\u0161iai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907534: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907534"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037229,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Ilgin\u0117s",
     "wof:parent_id":102073699,
     "wof:placetype":"locality",

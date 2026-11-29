@@ -9,6 +9,19 @@
     "geom:bbox":"24.77558,56.13529,24.77558,56.13529",
     "geom:latitude":56.13529,
     "geom:longitude":24.77558,
+    "gn:admin1_code":"60",
+    "gn:admin2_code":"36",
+    "gn:asciiname":"Bartasiskis",
+    "gn:country_code":"LT",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907296,
+    "gn:latitude":56.13529,
+    "gn:longitude":24.77558,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Bartasi\u0161kis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073727 (Bir\u017eai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907296: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907296"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036997,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Bartasi\u0161kis",
     "wof:parent_id":102073727,
     "wof:placetype":"locality",

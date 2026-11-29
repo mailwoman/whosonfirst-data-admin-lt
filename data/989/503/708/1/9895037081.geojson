@@ -9,6 +9,19 @@
     "geom:bbox":"22.7822,54.74056,22.7822,54.74056",
     "geom:latitude":54.74056,
     "geom:longitude":22.7822,
+    "gn:admin1_code":"59",
+    "gn:admin2_code":"39",
+    "gn:asciiname":"Sukleliai",
+    "gn:country_code":"LT",
+    "gn:dem":57,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907381,
+    "gn:latitude":54.74056,
+    "gn:longitude":22.7822,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"\u0160\u016bkleliai",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073601 (Vilkavi\u0161kis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907381: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907381"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037081,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"\u0160\u016bkleliai",
     "wof:parent_id":102073601,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.96327,55.98145,25.96327,55.98145",
     "geom:latitude":55.98145,
     "geom:longitude":25.96327,
+    "gn:admin1_code":"60",
+    "gn:admin2_code":"73",
+    "gn:asciiname":"Juodupiskis",
+    "gn:country_code":"LT",
+    "gn:dem":117,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907351,
+    "gn:latitude":55.98145,
+    "gn:longitude":25.96327,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Juodupi\u0161kis",
+    "gn:timezone":"Europe/Vilnius",
     "iso:country":"LT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102073721 (Roki\u0161kis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907351: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907351"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037051,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932850,
     "wof:name":"Juodupi\u0161kis",
     "wof:parent_id":102073721,
     "wof:placetype":"locality",
