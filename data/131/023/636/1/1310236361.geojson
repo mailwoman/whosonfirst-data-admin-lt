@@ -27,6 +27,12 @@
     "lbl:bbox":"22.79156,55.18875,22.83156,55.22875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817884407831: \"e2fb33fd-0202-44ba-ac7d-b97d5146198e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":595929
+        "gn:id":595929,
+        "ovtr:id":"e2fb33fd-0202-44ba-ac7d-b97d5146198e"
     },
     "wof:country":"LT",
     "wof:geomhash":"3618f8d1116b65924909863ff179bcfa",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310236361,
-    "wof:lastmodified":1566597701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pavidaujys",
     "wof:parent_id":102073631,
     "wof:placetype":"locality",

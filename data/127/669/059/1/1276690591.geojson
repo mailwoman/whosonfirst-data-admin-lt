@@ -27,6 +27,12 @@
     "lbl:bbox":"22.43738,55.41178,22.47738,55.45178",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179749914252: \"d7a113aa-beaa-4164-893b-753360e94a16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11302293
+        "gn:id":11302293,
+        "ovtr:id":"d7a113aa-beaa-4164-893b-753360e94a16"
     },
     "wof:country":"LT",
     "wof:geomhash":"2244a8c57b36f1d915dc36bffa498c02",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276690591,
-    "wof:lastmodified":1566597198,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dvarcieciai",
     "wof:parent_id":102073637,
     "wof:placetype":"locality",

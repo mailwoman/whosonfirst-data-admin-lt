@@ -14,6 +14,12 @@
     "lbl:latitude":54.692957,
     "lbl:longitude":25.411303,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85897747 name=Fabijoniskes language=pol privateuse=variant: \"Fabijoni\u0161k\u0117s is a different Vilnius district 10 km to the west with its own neighbourhood record 85897749; the Polish name of Naujoji Vilnia is Nowa Wilejka, which is already present.\"",
+            "property":"name:pol_x_variant"
+        }
+    ],
     "mps:latitude":54.691285,
     "mps:longitude":25.383949,
     "mz:hierarchy_label":0,
@@ -79,9 +85,6 @@
     ],
     "name:pol_x_preferred":[
         "Nowa Wilejka"
-    ],
-    "name:pol_x_variant":[
-        "Fabijoniskes"
     ],
     "name:rus_x_preferred":[
         "\u041d\u0430\u0443\u0439\u043e\u0439\u0438-\u0412\u0438\u043b\u044c\u043d\u044f"
@@ -168,7 +171,7 @@
     "wof:lang":[
         "unk"
     ],
-    "wof:lastmodified":1690938626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naujoji Vilnia",
     "wof:parent_id":101753031,
     "wof:placetype":"neighbourhood",

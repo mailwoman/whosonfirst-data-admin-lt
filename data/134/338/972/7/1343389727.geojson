@@ -27,6 +27,12 @@
     "lbl:bbox":"24.68272,55.07866,24.72272,55.11866",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8987496117935: \"0d3ef363-90c1-46ca-9856-5df940d34ef6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11311725
+        "gn:id":11311725,
+        "ovtr:id":"0d3ef363-90c1-46ca-9856-5df940d34ef6"
     },
     "wof:country":"LT",
     "wof:geomhash":"a3b5cb20d15154cc9d6c761dc936a37e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343389727,
-    "wof:lastmodified":1566596728,
+    "wof:lastmodified":1796066469,
     "wof:name":"Praniukaj",
     "wof:parent_id":102073663,
     "wof:placetype":"locality",

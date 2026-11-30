@@ -14,6 +14,18 @@
     "lbl:latitude":54.681132,
     "lbl:longitude":25.299063,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6955406: \"6955406\tU\u017eupis\tUzupis\t...\t54.68152\t25.29997\tP\tPPLX\tLT\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6955406"
+        },
+        {
+            "citation":"GeoNames row 6955406: \"11566247\t6955406\tru\t\u0423\u0436\u0443\u043f\u0438\u0441\"",
+            "property":"name:rus_x_preferred",
+            "url":"https://www.geonames.org/6955406"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:is_funky":0,
@@ -26,6 +38,9 @@
     "name:lit_x_preferred":[
         "U\u017eupis"
     ],
+    "name:rus_x_preferred":[
+        "\u0423\u0436\u0443\u043f\u0438\u0441"
+    ],
     "src:lbl_centroid":"mz",
     "wof:belongsto":[
         85685759,
@@ -34,7 +49,9 @@
         101753031
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":6955406
+    },
     "wof:country":"LT",
     "wof:created":1491367809,
     "wof:geomhash":"f4063dcc0ae695d7a171118b1464ad45",
@@ -48,7 +65,7 @@
         }
     ],
     "wof:id":1108949655,
-    "wof:lastmodified":1566597670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uzupis",
     "wof:parent_id":101753031,
     "wof:placetype":"neighbourhood",

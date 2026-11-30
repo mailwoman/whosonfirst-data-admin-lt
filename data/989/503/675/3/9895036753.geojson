@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12907046: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12907046"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8418018261201: \"ccc3302b-97ec-4d11-bc5d-4e28280e5a2a\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12907046
+        "gn:id":12907046,
+        "ovtr:id":"ccc3302b-97ec-4d11-bc5d-4e28280e5a2a"
     },
     "wof:country":"LT",
     "wof:geomhash":"ef8a056099e7135b041eeba4b9f4f94b",
@@ -73,7 +78,7 @@
         }
     ],
     "wof:id":9895036753,
-    "wof:lastmodified":1795932850,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kienavas",
     "wof:parent_id":102073665,
     "wof:placetype":"locality",

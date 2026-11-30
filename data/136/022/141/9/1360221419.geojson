@@ -27,6 +27,12 @@
     "lbl:bbox":"25.52756,55.15953,25.56756,55.19953",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615010715727: \"1ead804d-c295-455d-8130-8d10f2de7a25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11297391
+        "gn:id":11297391,
+        "ovtr:id":"1ead804d-c295-455d-8130-8d10f2de7a25"
     },
     "wof:country":"LT",
     "wof:geomhash":"3db9a2bcabe236da0cde6ca4e1309631",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360221419,
-    "wof:lastmodified":1566597843,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sklreriskes",
     "wof:parent_id":102073661,
     "wof:placetype":"locality",

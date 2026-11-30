@@ -27,6 +27,12 @@
     "lbl:bbox":"23.5166,55.96364,23.5566,56.00364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804169449268: \"3500b34c-aae2-4012-a844-9cc8c06ef95f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11306252
+        "gn:id":11306252,
+        "ovtr:id":"3500b34c-aae2-4012-a844-9cc8c06ef95f"
     },
     "wof:country":"LT",
     "wof:geomhash":"c14ba4cb09172da0cb3fda8b2155fcec",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310635605,
-    "wof:lastmodified":1566597749,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilguiciai",
     "wof:parent_id":102073717,
     "wof:placetype":"locality",
